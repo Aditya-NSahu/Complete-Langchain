@@ -1,0 +1,31 @@
+langchain
+ipykernel
+
+# Environment variable management
+python-dotenv
+
+# UI
+streamlit
+
+# Google Gemini (NEW)
+langchain-google-genai
+google-generativeai
+
+# Document loaders and data ingestion
+langchain_community
+pypdf
+pymupdf
+bs4
+lxml
+wikipedia
+arxiv
+
+# Hugging Face Embeddings
+sentence-transformers
+langchain-huggingface
+
+# ML / DL
+tf-keras
+
+# Local LLMs
+langchain-ollama
